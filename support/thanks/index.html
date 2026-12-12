@@ -39,7 +39,7 @@ footer a{margin:0 8px}
 </head>
 <body>
 <header><div class="w">
-<p>ArabPDF: PDF Reader &amp; Scanner · PDF بالعربي</p>
+<p id="kicker">ArabPDF: PDF Reader &amp; Scanner</p>
 <h1 id="title"></h1>
 <nav aria-label="Language"><a href="#en" id="l-en">English</a><a href="#ar" id="l-ar" lang="ar">العربية</a></nav>
 </div></header>
@@ -50,7 +50,7 @@ footer a{margin:0 8px}
 <footer><a href="/privacy/" data-keep id="fp">Privacy policy</a><a href="/support/" data-keep id="fs">Support</a></footer>
 <script>
 {
-const T={"en": {"title": "Thank you", "msg": "Your message was sent. We'll reply by email, usually within 2 working days.", "back": "Back to support", "fp": "Privacy policy", "fs": "Support"}, "ar": {"title": "شكرًا لك", "msg": "وصلتنا رسالتك، وسنرد عليك عبر البريد عادةً خلال يومَي عمل.", "back": "العودة إلى الدعم", "fp": "سياسة الخصوصية", "fs": "الدعم"}};
+const T={"en": {"kicker": "ArabPDF: PDF Reader & Scanner", "title": "Thank you", "msg": "Your message was sent. We'll reply by email, usually within 2 working days.", "back": "Back to support", "fp": "Privacy policy", "fs": "Support"}, "ar": {"kicker": "PDF بالعربي: قارئ | ماسح ضوئي", "title": "شكرًا لك", "msg": "وصلتنا رسالتك، وسنرد عليك عبر البريد عادةً خلال يومَي عمل.", "back": "العودة إلى الدعم", "fp": "سياسة الخصوصية", "fs": "الدعم"}};
 function show(){
   let l=location.hash.slice(1);
   if(!T[l]) l=(navigator.language||"").toLowerCase().startsWith("ar")?"ar":"en";

@@ -33,7 +33,7 @@ ul{padding-inline-start:22px}
 </head>
 <body>
 <header><div class="w">
-<p id="kicker">ArabPDF: PDF Reader &amp; Scanner · PDF بالعربي</p>
+<p id="kicker">ArabPDF: PDF Reader &amp; Scanner</p>
 <h1 id="title">Privacy policy</h1>
 <p id="eff">Effective 12 December 2026</p>
 <nav aria-label="Language"><a href="#en" id="l-en">English</a><a href="#ar" id="l-ar" lang="ar">العربية</a></nav>
@@ -164,11 +164,13 @@ ul{padding-inline-start:22px}
 <script>
 {
 const T={en:{t:"Privacy policy",e:"Effective 12 December 2026",d:"ltr"},ar:{t:"سياسة الخصوصية",e:"تاريخ السريان: 12 ديسمبر 2026",d:"rtl"}};
+const K={en:"ArabPDF: PDF Reader & Scanner",ar:"PDF بالعربي: قارئ | ماسح ضوئي"};
 function show(){
   let l=location.hash.slice(1);
   if(!T[l]) l=(navigator.language||"").toLowerCase().startsWith("ar")?"ar":"en";
   document.documentElement.lang=l;document.documentElement.dir=T[l].d;
   document.getElementById("title").textContent=T[l].t;
+  document.getElementById("kicker").textContent=K[l];
   document.getElementById("eff").textContent=T[l].e;
   document.title=(l==="ar"?"سياسة الخصوصية · PDF بالعربي":"ArabPDF privacy policy");
   for(const k of ["en","ar"]){document.getElementById("sec-"+k).classList.toggle("on",k===l);document.getElementById("l-"+k).setAttribute("aria-current",k===l)}
