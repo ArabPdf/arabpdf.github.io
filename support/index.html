@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ArabPDF support</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#141012);--ink:light-dark(#1d1416,#f3ecee);--mute:light-dark(#5d5155,#b9adb1);--line:light-dark(#eadfe2,#34292d);--card:light-dark(#faf5f6,#1e171a);--acc:light-dark(#a3122f,#ff6b86)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "IBM Plex Sans Arabic",-apple-system,"Segoe UI",Tahoma,sans-serif;overflow-x:clip}
+header{background:linear-gradient(135deg,#d42a3c,#7a1030);color:#fff;padding:40px 20px 34px}
+.w{max-width:760px;margin:0 auto}
+header p{margin:0;opacity:.85;font-size:15px}
+h1{font-size:clamp(30px,6vw,44px);line-height:1.1;margin:6px 0 12px}
+nav{display:flex;gap:8px;margin-top:18px;flex-wrap:wrap}
+nav a{color:#fff;text-decoration:none;border:1px solid rgba(255,255,255,.5);border-radius:999px;padding:9px 18px;min-height:44px;display:inline-flex;align-items:center;font-weight:600}
+nav a[aria-current=true]{background:#fff;color:#7a1030}
+nav a:focus-visible{outline:3px solid #fff;outline-offset:2px}
+main{padding:8px 20px 60px}
+section[lang]{display:none}section[lang].on{display:block}
+h2{font-size:22px;line-height:1.3;margin:34px 0 8px}
+a{color:var(--acc)}
+details{border-bottom:1px solid var(--line);padding:12px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+form{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;display:grid;gap:14px;margin-top:14px}
+label{display:grid;gap:6px;font-weight:600;font-size:15px}
+input,select,textarea{font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:11px 12px;width:100%}
+textarea{min-height:150px;resize:vertical}
+input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--acc);outline-offset:1px}
+button{font:inherit;font-weight:700;color:#fff;background:#a3122f;border:0;border-radius:999px;min-height:48px;padding:0 26px;cursor:pointer;justify-self:start}
+button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.hp{position:absolute;left:-9999px}
+.note{color:var(--mute);font-size:14px;margin:0}
+footer{border-top:1px solid var(--line);color:var(--mute);font-size:14px;padding:20px;text-align:center}
+footer a{margin:0 8px}
+</style>
+</head>
+<body>
+<header><div class="w">
+<p>ArabPDF: PDF Reader &amp; Scanner · PDF بالعربي</p>
+<h1 id="title"></h1>
+<nav aria-label="Language"><a href="#en" id="l-en">English</a><a href="#ar" id="l-ar" lang="ar">العربية</a></nav>
+</div></header>
+<main class="w">
+<section lang="en" dir="ltr" id="sec-en">
+<h2>Common questions</h2>
+<details><summary>Are my files uploaded anywhere?</summary><p>No. Reading text, search, Word conversion, compressing and scanning all happen on your iPhone, without the internet. We never receive your files.</p></details>
+<details><summary>How do I restore my purchase on a new iPhone?</summary><p>Open the app, go to Settings › About › Restore Purchases, signed in with the same Apple ID you bought with.</p></details>
+<details><summary>How do I cancel my subscription?</summary><p>On your iPhone open Settings › your name › Subscriptions › ArabPDF › Cancel Subscription. Apple handles all billing and refunds.</p></details>
+<details><summary>The text I copied from a scan looks wrong. What can I do?</summary><p>Scan in good light with the page flat and filling the frame. If it is still wrong, tell us below what kind of document it was (no private text, please) so we can improve the reader.</p></details>
+<details><summary>How do I stop sharing usage data?</summary><p>In the app go to Settings › Privacy and turn off Share anonymous usage data. It also stops crash reports.</p></details>
+<h2>Write to us</h2>
+<form action="https://formsubmit.co/support.arabpdf@gmail.com" method="POST">
+<input type="hidden" name="_subject" value="ArabPDF support form (en)">
+<input type="hidden" name="_template" value="table">
+<input type="hidden" name="_next" value="https://arabpdf.github.io/support/thanks/#en">
+<input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+<label>Your email<input type="email" name="email" required autocomplete="email" dir="ltr"></label>
+<label>Topic<select name="topic">
+<option>A problem or error</option>
+<option>Purchases and subscription</option>
+<option>Idea or suggestion</option>
+<option>Privacy</option>
+<option>Something else</option>
+</select></label>
+<label>Message<textarea name="message" required maxlength="5000" placeholder="If you saw an error, include its code. Please don't paste private document text."></textarea></label>
+<button type="submit">Send</button>
+<p class="note">We reply by email, usually within 2 working days. You can also write to <a href="mailto:support.arabpdf@gmail.com" dir="ltr">support.arabpdf@gmail.com</a>.</p>
+</form>
+</section>
+<section lang="ar" dir="rtl" id="sec-ar">
+<h2>أسئلة شائعة</h2>
+<details><summary>هل تُرفع ملفاتي إلى أي مكان؟</summary><p>لا. قراءة النص والبحث والتحويل إلى وورد والضغط والمسح الضوئي تجري كلها على جهازك دون إنترنت، ولا تصلنا ملفاتك أبدًا.</p></details>
+<details><summary>كيف أستعيد مشترياتي على آيفون جديد؟</summary><p>افتح التطبيق ثم الإعدادات › حول › استعادة المشتريات، وأنت مسجّل بحساب Apple نفسه الذي اشتريت به.</p></details>
+<details><summary>كيف ألغي اشتراكي؟</summary><p>افتح إعدادات الآيفون › اسمك › الاشتراكات › PDF بالعربي › إلغاء الاشتراك. تتولى Apple الفوترة والمبالغ المستردة.</p></details>
+<details><summary>النص الذي نسخته من صفحة ممسوحة غير صحيح، ماذا أفعل؟</summary><p>امسح الصفحة في إضاءة جيدة وهي مستوية وتملأ الإطار. وإن بقي الخطأ فأخبرنا أدناه بنوع المستند (دون نصوص خاصة) لنحسّن القراءة.</p></details>
+<details><summary>كيف أوقف مشاركة بيانات الاستخدام؟</summary><p>في التطبيق افتح الإعدادات › الخصوصية وأوقف «مشاركة بيانات الاستخدام المجهولة»، وهذا يوقف تقارير الأعطال أيضًا.</p></details>
+<h2>راسلنا</h2>
+<form action="https://formsubmit.co/support.arabpdf@gmail.com" method="POST">
+<input type="hidden" name="_subject" value="ArabPDF support form (ar)">
+<input type="hidden" name="_template" value="table">
+<input type="hidden" name="_next" value="https://arabpdf.github.io/support/thanks/#ar">
+<input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+<label>بريدك الإلكتروني<input type="email" name="email" required autocomplete="email" dir="ltr"></label>
+<label>الموضوع<select name="topic">
+<option>مشكلة أو خطأ</option>
+<option>المشتريات والاشتراك</option>
+<option>فكرة أو اقتراح</option>
+<option>الخصوصية</option>
+<option>موضوع آخر</option>
+</select></label>
+<label>رسالتك<textarea name="message" required maxlength="5000" placeholder="إن ظهرت لك رسالة خطأ فاذكر رمزها. يُرجى عدم لصق نصوص مستندات خاصة."></textarea></label>
+<button type="submit">إرسال</button>
+<p class="note">نرد عبر البريد، عادةً خلال يومَي عمل. ويمكنك أيضًا مراسلتنا على <a href="mailto:support.arabpdf@gmail.com" dir="ltr">support.arabpdf@gmail.com</a>.</p>
+</form>
+</section>
+</main>
+<footer><a href="/privacy/" data-keep id="fp">Privacy policy</a><a href="/support/" data-keep id="fs">Support</a></footer>
+<script>
+{
+const T={"en": {"title": "Support", "fp": "Privacy policy", "fs": "Support"}, "ar": {"title": "الدعم", "fp": "سياسة الخصوصية", "fs": "الدعم"}};
+function show(){
+  let l=location.hash.slice(1);
+  if(!T[l]) l=(navigator.language||"").toLowerCase().startsWith("ar")?"ar":"en";
+  document.documentElement.lang=l;document.documentElement.dir=l==="ar"?"rtl":"ltr";
+  for(const id in T[l]) {const e=document.getElementById(id); if(e) e.textContent=T[l][id];}
+  for(const k of ["en","ar"]){const s=document.getElementById("sec-"+k); if(s) s.classList.toggle("on",k===l);document.getElementById("l-"+k).setAttribute("aria-current",k===l)}
+  for(const a of document.querySelectorAll("a[data-keep]")) a.hash=l;
+}
+addEventListener("hashchange",show);show();
+}
+</script>
+</body>
+</html>
